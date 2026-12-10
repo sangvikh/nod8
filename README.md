@@ -42,7 +42,7 @@ Register and load/store form:
 
 ```text
 [ 0 | cond | alu2 alu1 alu0 | src2 src1 src0 ]
-[ NW | LD | ST | spare | dst2 dst1 dst0 ]
+[ NW | LD | ST | spare1 spare0 | dst2 dst1 dst0 ]
 ```
 
 `NW` suppresses destination writeback. It supports register-form `CMP`, `TST`, harmless `MOV.NW` operations, and future extension markers.
