@@ -33,7 +33,7 @@ The three-bit register fields address eight architectural registers:
 Immediate form:
 
 ```text
-[ 0 | cond | alu2 alu1 alu0 | src2 src1 src0 ] [ imm8 ]
+[ 1 | cond | alu2 alu1 alu0 | src2 src1 src0 ] [ imm8 ]
 ```
 
 The `src` field always selects the pointer/source register. For an immediate ALU operation, the second byte supplies the full 8-bit immediate.
